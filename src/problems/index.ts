@@ -1,0 +1,308 @@
+import type { Problem } from '../types'
+import { threeSum } from './3sum'
+import { addTwoNumbers } from './add-two-numbers'
+import { alienOrder } from './alien-dictionary'
+import { isBalanced } from './balanced-binary-tree'
+import { maxProfitCooldown } from './best-time-to-buy-and-sell-stock-with-cooldown'
+import { maxProfit } from './best-time-to-buy-and-sell-stock'
+import { binarySearch } from './binary-search'
+import { levelOrder } from './binary-tree-level-order-traversal'
+import { maxPathSum } from './binary-tree-maximum-path-sum'
+import { rightSideView } from './binary-tree-right-side-view'
+import { maxCoins } from './burst-balloons'
+import { carFleet } from './car-fleet'
+import { findCheapestPrice } from './cheapest-flights-within-k-stops'
+import { climbStairs } from './climbing-stairs'
+import { cloneGraph } from './clone-graph'
+import { change } from './coin-change-ii'
+import { coinChange } from './coin-change'
+import { combinationSum2 } from './combination-sum-ii'
+import { combinationSum4 } from './combination-sum-iv'
+import { combinationSum } from './combination-sum'
+import { buildTree } from './construct-binary-tree-from-preorder-and-inorder-traversal'
+import { maxArea } from './container-with-most-water'
+import { containsDuplicate } from './contains-duplicate'
+import { copyRandomList } from './copy-list-with-random-pointer'
+import { goodNodes } from './count-good-nodes-in-binary-tree'
+import { countBits } from './counting-bits'
+import { findOrder } from './course-schedule-ii'
+import { canFinish } from './course-schedule'
+import { dailyTemperatures } from './daily-temperatures'
+import { numDecodings } from './decode-ways'
+import { wordDictionary } from './design-add-and-search-words-data-structure'
+import { twitter } from './design-twitter'
+import { detectSquares } from './detect-squares'
+import { diameterOfBinaryTree } from './diameter-of-binary-tree'
+import { numDistinct } from './distinct-subsequences'
+import { minDistance } from './edit-distance'
+import { codecStrings } from './encode-and-decode-strings'
+import { evalRPN } from './evaluate-reverse-polish-notation'
+import { medianFinder } from './find-median-from-data-stream'
+import { findMin } from './find-minimum-in-rotated-sorted-array'
+import { findDuplicate } from './find-the-duplicate-number'
+import { canCompleteCircuit } from './gas-station'
+import { generateParenthesis } from './generate-parentheses'
+import { validTree } from './graph-valid-tree'
+import { groupAnagrams } from './group-anagrams'
+import { isNStraightHand } from './hand-of-straights'
+import { isHappy } from './happy-number'
+import { robCircle } from './house-robber-ii'
+import { rob } from './house-robber'
+import { trie } from './implement-trie-prefix-tree'
+import { insertInterval } from './insert-interval'
+import { isInterleave } from './interleaving-string'
+import { invertTree } from './invert-binary-tree'
+import { jump } from './jump-game-ii'
+import { canJump } from './jump-game'
+import { kClosest } from './k-closest-points-to-origin'
+import { minEatingSpeed } from './koko-eating-bananas'
+import { kthLargestStream } from './kth-largest-element-in-a-stream'
+import { findKthLargest } from './kth-largest-element-in-an-array'
+import { kthSmallest } from './kth-smallest-element-in-a-bst'
+import { largestRectangleArea } from './largest-rectangle-in-histogram'
+import { lastStoneWeight } from './last-stone-weight'
+import { letterCombinations } from './letter-combinations-of-a-phone-number'
+import { hasCycle } from './linked-list-cycle'
+import { lcs } from './longest-common-subsequence'
+import { longestConsecutive } from './longest-consecutive-sequence'
+import { longestIncreasingPath } from './longest-increasing-path-in-a-matrix'
+import { lengthOfLIS } from './longest-increasing-subsequence'
+import { longestPalindrome } from './longest-palindromic-substring'
+import { characterReplacement } from './longest-repeating-character-replacement'
+import { lengthOfLongestSubstring } from './longest-substring-without-repeating-characters'
+import { lcaBST } from './lowest-common-ancestor-of-a-binary-search-tree'
+import { lruCache } from './lru-cache'
+import { maxAreaOfIsland } from './max-area-of-island'
+import { maxDepth } from './maximum-depth-of-binary-tree'
+import { maxProduct } from './maximum-product-subarray'
+import { maxSubArray } from './maximum-subarray'
+import { findMedianSortedArrays } from './median-of-two-sorted-arrays'
+import { minMeetingRooms } from './meeting-rooms-ii'
+import { canAttendMeetings } from './meeting-rooms'
+import { mergeIntervals } from './merge-intervals'
+import { mergeKLists } from './merge-k-sorted-lists'
+import { mergeTriplets } from './merge-triplets-to-form-target-triplet'
+import { mergeTwoLists } from './merge-two-sorted-lists'
+import { minCostClimbingStairs } from './min-cost-climbing-stairs'
+import { minCostConnectPoints } from './min-cost-to-connect-all-points'
+import { minStack } from './min-stack'
+import { minInterval } from './minimum-interval-to-include-each-query'
+import { minWindow } from './minimum-window-substring'
+import { missingNumber } from './missing-number'
+import { multiply } from './multiply-strings'
+import { solveNQueens } from './n-queens'
+import { networkDelayTime } from './network-delay-time'
+import { eraseOverlapIntervals } from './non-overlapping-intervals'
+import { hammingWeight } from './number-of-1-bits'
+import { countComponents } from './number-of-connected-components-in-an-undirected-graph'
+import { numIslands } from './number-of-islands'
+import { pacificAtlantic } from './pacific-atlantic-water-flow'
+import { partition } from './palindrome-partitioning'
+import { countSubstrings } from './palindromic-substrings'
+import { canPartition } from './partition-equal-subset-sum'
+import { partitionLabels } from './partition-labels'
+import { checkInclusion } from './permutation-in-string'
+import { permute } from './permutations'
+import { plusOne } from './plus-one'
+import { myPow } from './powx-n'
+import { productExceptSelf } from './product-of-array-except-self'
+import { findItinerary } from './reconstruct-itinerary'
+import { findRedundantConnection } from './redundant-connection'
+import { isMatch } from './regular-expression-matching'
+import { removeNthFromEnd } from './remove-nth-node-from-end-of-list'
+import { reorderList } from './reorder-list'
+import { reverseBits } from './reverse-bits'
+import { reverseInteger } from './reverse-integer'
+import { reverseList } from './reverse-linked-list'
+import { reverseKGroup } from './reverse-nodes-in-k-group'
+import { rotate } from './rotate-image'
+import { orangesRotting } from './rotting-oranges'
+import { isSameTree } from './same-tree'
+import { searchMatrix } from './search-a-2d-matrix'
+import { searchRotated } from './search-in-rotated-sorted-array'
+import { codec } from './serialize-and-deserialize-binary-tree'
+import { setZeroes } from './set-matrix-zeroes'
+import { singleNumber } from './single-number'
+import { maxSlidingWindow } from './sliding-window-maximum'
+import { spiralOrder } from './spiral-matrix'
+import { subsetsWithDup } from './subsets-ii'
+import { subsets } from './subsets'
+import { isSubtree } from './subtree-of-another-tree'
+import { getSum } from './sum-of-two-integers'
+import { solveRegions } from './surrounded-regions'
+import { swimInWater } from './swim-in-rising-water'
+import { findTargetSumWays } from './target-sum'
+import { leastInterval } from './task-scheduler'
+import { timeMap } from './time-based-key-value-store'
+import { topKFrequent } from './top-k-frequent-elements'
+import { trap } from './trapping-rain-water'
+import { twoSumSorted } from './two-sum-ii-input-array-is-sorted'
+import { twoSum } from './two-sum'
+import { uniquePaths } from './unique-paths'
+import { isAnagram } from './valid-anagram'
+import { isPalindrome } from './valid-palindrome'
+import { validParentheses } from './valid-parentheses'
+import { checkValidString } from './valid-parenthesis-string'
+import { isValidSudoku } from './valid-sudoku'
+import { isValidBST } from './validate-binary-search-tree'
+import { wallsAndGates } from './walls-and-gates'
+import { wordBreak } from './word-break'
+import { ladderLength } from './word-ladder'
+import { findWords } from './word-search-ii'
+import { exist } from './word-search'
+
+export const PROBLEMS: Problem[] = [
+  threeSum,
+  addTwoNumbers,
+  alienOrder,
+  isBalanced,
+  maxProfitCooldown,
+  maxProfit,
+  binarySearch,
+  levelOrder,
+  maxPathSum,
+  rightSideView,
+  maxCoins,
+  carFleet,
+  findCheapestPrice,
+  climbStairs,
+  cloneGraph,
+  change,
+  coinChange,
+  combinationSum2,
+  combinationSum4,
+  combinationSum,
+  buildTree,
+  maxArea,
+  containsDuplicate,
+  copyRandomList,
+  goodNodes,
+  countBits,
+  findOrder,
+  canFinish,
+  dailyTemperatures,
+  numDecodings,
+  wordDictionary,
+  twitter,
+  detectSquares,
+  diameterOfBinaryTree,
+  numDistinct,
+  minDistance,
+  codecStrings,
+  evalRPN,
+  medianFinder,
+  findMin,
+  findDuplicate,
+  canCompleteCircuit,
+  generateParenthesis,
+  validTree,
+  groupAnagrams,
+  isNStraightHand,
+  isHappy,
+  robCircle,
+  rob,
+  trie,
+  insertInterval,
+  isInterleave,
+  invertTree,
+  jump,
+  canJump,
+  kClosest,
+  minEatingSpeed,
+  kthLargestStream,
+  findKthLargest,
+  kthSmallest,
+  largestRectangleArea,
+  lastStoneWeight,
+  letterCombinations,
+  hasCycle,
+  lcs,
+  longestConsecutive,
+  longestIncreasingPath,
+  lengthOfLIS,
+  longestPalindrome,
+  characterReplacement,
+  lengthOfLongestSubstring,
+  lcaBST,
+  lruCache,
+  maxAreaOfIsland,
+  maxDepth,
+  maxProduct,
+  maxSubArray,
+  findMedianSortedArrays,
+  minMeetingRooms,
+  canAttendMeetings,
+  mergeIntervals,
+  mergeKLists,
+  mergeTriplets,
+  mergeTwoLists,
+  minCostClimbingStairs,
+  minCostConnectPoints,
+  minStack,
+  minInterval,
+  minWindow,
+  missingNumber,
+  multiply,
+  solveNQueens,
+  networkDelayTime,
+  eraseOverlapIntervals,
+  hammingWeight,
+  countComponents,
+  numIslands,
+  pacificAtlantic,
+  partition,
+  countSubstrings,
+  canPartition,
+  partitionLabels,
+  checkInclusion,
+  permute,
+  plusOne,
+  myPow,
+  productExceptSelf,
+  findItinerary,
+  findRedundantConnection,
+  isMatch,
+  removeNthFromEnd,
+  reorderList,
+  reverseBits,
+  reverseInteger,
+  reverseList,
+  reverseKGroup,
+  rotate,
+  orangesRotting,
+  isSameTree,
+  searchMatrix,
+  searchRotated,
+  codec,
+  setZeroes,
+  singleNumber,
+  maxSlidingWindow,
+  spiralOrder,
+  subsetsWithDup,
+  subsets,
+  isSubtree,
+  getSum,
+  solveRegions,
+  swimInWater,
+  findTargetSumWays,
+  leastInterval,
+  timeMap,
+  topKFrequent,
+  trap,
+  twoSumSorted,
+  twoSum,
+  uniquePaths,
+  isAnagram,
+  isPalindrome,
+  validParentheses,
+  checkValidString,
+  isValidSudoku,
+  isValidBST,
+  wallsAndGates,
+  wordBreak,
+  ladderLength,
+  findWords,
+  exist,
+]
+
+export const problemBySlug: Record<string, Problem> = Object.fromEntries(PROBLEMS.map((p) => [p.slug, p]))
