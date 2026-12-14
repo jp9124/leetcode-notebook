@@ -1,0 +1,22 @@
+# Netlify build settings. Netlify reads this file automatically when the repo is connected.
+
+[build]
+  command = "npm run build"
+  publish = "dist"
+
+[build.environment]
+  # Vite 7 needs Node 20.19+ or 22.12+. Pin an LTS version so the build doesn't depend on Netlify's default.
+  NODE_VERSION = "22"
+
+# Vite puts a content hash in every file name under /assets, so browsers can cache those files forever.
+[[headers]]
+  for = "/assets/*"
+  [headers.values]
+    Cache-Control = "public, max-age=31536000, immutable"
+
+# The site uses hash URLs (#/p/two-sum), so every page is served from index.html anyway.
+# This fallback only matters if someone opens a mistyped path such as /foo directly.
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200
