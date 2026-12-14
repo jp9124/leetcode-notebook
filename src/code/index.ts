@@ -17,7 +17,14 @@ import { LC75_D } from './lc75-d'
 import { LC75_E } from './lc75-e'
 import { LC75_F } from './lc75-f'
 import { LC75_G } from './lc75-g'
+import { TI150_A } from './ti150-a'
+import { TI150_B } from './ti150-b'
+import { TI150_C } from './ti150-c'
+import { TI150_D } from './ti150-d'
+import { TI150_E } from './ti150-e'
+import { TI150_F } from './ti150-f'
+import { TI150_G } from './ti150-g'
 
-const tables: ImplTable[] = [ARRAY, STRING, BINARY, MATRIX_STACK, LINKED_LIST, HEAP, TREE, GRAPHS, GRAPHS2, GREEDY_BT, DP, LC75_A, LC75_B, LC75_C, LC75_D, LC75_E, LC75_F, LC75_G]
+const tables: ImplTable[] = [ARRAY, STRING, BINARY, MATRIX_STACK, LINKED_LIST, HEAP, TREE, GRAPHS, GRAPHS2, GREEDY_BT, DP, LC75_A, LC75_B, LC75_C, LC75_D, LC75_E, LC75_F, LC75_G, TI150_A, TI150_B, TI150_C, TI150_D, TI150_E, TI150_F, TI150_G]
 
 export const IMPLS: Record<string, ImplEntry> = Object.assign({}, ...tables)

@@ -205,6 +205,85 @@ import { minFlips } from './minimum-flips-to-make-a-or-b-equal-to-c'
 import { suggestedProducts } from './search-suggestions-system'
 import { findMinArrowShots } from './minimum-number-of-arrows-to-burst-balloons'
 import { stockSpanner } from './online-stock-span'
+import { mergeSortedArray } from './merge-sorted-array'
+import { removeElement } from './remove-element'
+import { removeDuplicates } from './remove-duplicates-from-sorted-array'
+import { removeDuplicatesII } from './remove-duplicates-from-sorted-array-ii'
+import { majorityElement } from './majority-element'
+import { rotateArray } from './rotate-array'
+import { maxProfitII } from './best-time-to-buy-and-sell-stock-ii'
+import { hIndex } from './h-index'
+import { candy } from './candy'
+import { romanToInt } from './roman-to-integer'
+import { intToRoman } from './integer-to-roman'
+import { lengthOfLastWord } from './length-of-last-word'
+import { longestCommonPrefix } from './longest-common-prefix'
+import { zigzagConvert } from './zigzag-conversion'
+import { strStr } from './find-the-index-of-the-first-occurrence-in-a-string'
+import { fullJustify } from './text-justification'
+import { minSubArrayLen } from './minimum-size-subarray-sum'
+import { findSubstring } from './substring-with-concatenation-of-all-words'
+import { gameOfLife } from './game-of-life'
+import { randomizedSet } from './insert-delete-getrandom-o1'
+import { canConstruct } from './ransom-note'
+import { isIsomorphic } from './isomorphic-strings'
+import { wordPattern } from './word-pattern'
+import { containsNearbyDuplicate } from './contains-duplicate-ii'
+import { summaryRanges } from './summary-ranges'
+import { simplifyPath } from './simplify-path'
+import { calculate } from './basic-calculator'
+import { addBinary } from './add-binary'
+import { singleNumberII } from './single-number-ii'
+import { rangeBitwiseAnd } from './bitwise-and-of-numbers-range'
+import { isPalindromeNumber } from './palindrome-number'
+import { trailingZeroes } from './factorial-trailing-zeroes'
+import { mySqrt } from './sqrtx'
+import { searchInsert } from './search-insert-position'
+import { searchRange } from './find-first-and-last-position-of-element-in-sorted-array'
+import { firstBadVersion } from './first-bad-version'
+import { longestPalindromeBuild } from './longest-palindrome'
+import { sortColors } from './sort-colors'
+import { myAtoi } from './string-to-integer-atoi'
+import { findAnagrams } from './find-all-anagrams-in-a-string'
+import { reverseBetween } from './reverse-linked-list-ii'
+import { deleteDuplicatesII } from './remove-duplicates-from-sorted-list-ii'
+import { rotateRight } from './rotate-list'
+import { partitionList } from './partition-list'
+import { sortList } from './sort-list'
+import { middleNode } from './middle-of-the-linked-list'
+import { myQueue } from './implement-queue-using-stacks'
+import { isSymmetric } from './symmetric-tree'
+import { buildTreeInPost } from './construct-binary-tree-from-inorder-and-postorder-traversal'
+import { connectNextII } from './populating-next-right-pointers-in-each-node-ii'
+import { flatten } from './flatten-binary-tree-to-linked-list'
+import { hasPathSum } from './path-sum'
+import { sumNumbers } from './sum-root-to-leaf-numbers'
+import { bstIterator } from './binary-search-tree-iterator'
+import { countNodes } from './count-complete-tree-nodes'
+import { averageOfLevels } from './average-of-levels-in-binary-tree'
+import { zigzagLevelOrder } from './binary-tree-zigzag-level-order-traversal'
+import { getMinimumDifference } from './minimum-absolute-difference-in-bst'
+import { sortedArrayToBST } from './convert-sorted-array-to-binary-search-tree'
+import { constructQuadTree } from './construct-quad-tree'
+import { floodFill } from './flood-fill'
+import { updateMatrix } from './01-matrix'
+import { snakesAndLadders } from './snakes-and-ladders'
+import { minMutation } from './minimum-genetic-mutation'
+import { combine } from './combinations'
+import { totalNQueens } from './n-queens-ii'
+import { accountsMerge } from './accounts-merge'
+import { findMinHeightTrees } from './minimum-height-trees'
+import { maxSubarraySumCircular } from './maximum-sum-circular-subarray'
+import { findMaximizedCapital } from './ipo'
+import { kSmallestPairs } from './find-k-pairs-with-smallest-sums'
+import { maxPoints } from './max-points-on-a-line'
+import { minimumTotal } from './triangle'
+import { minPathSum } from './minimum-path-sum'
+import { uniquePathsWithObstacles } from './unique-paths-ii'
+import { maxProfitIII } from './best-time-to-buy-and-sell-stock-iii'
+import { maxProfitIV } from './best-time-to-buy-and-sell-stock-iv'
+import { maximalSquare } from './maximal-square'
+import { jobScheduling } from './maximum-profit-in-job-scheduling'
 
 export const PROBLEMS: Problem[] = [
   threeSum,
@@ -413,6 +492,85 @@ export const PROBLEMS: Problem[] = [
   suggestedProducts,
   findMinArrowShots,
   stockSpanner,
+  mergeSortedArray,
+  removeElement,
+  removeDuplicates,
+  removeDuplicatesII,
+  majorityElement,
+  rotateArray,
+  maxProfitII,
+  hIndex,
+  candy,
+  romanToInt,
+  intToRoman,
+  lengthOfLastWord,
+  longestCommonPrefix,
+  zigzagConvert,
+  strStr,
+  fullJustify,
+  minSubArrayLen,
+  findSubstring,
+  gameOfLife,
+  randomizedSet,
+  canConstruct,
+  isIsomorphic,
+  wordPattern,
+  containsNearbyDuplicate,
+  summaryRanges,
+  simplifyPath,
+  calculate,
+  addBinary,
+  singleNumberII,
+  rangeBitwiseAnd,
+  isPalindromeNumber,
+  trailingZeroes,
+  mySqrt,
+  searchInsert,
+  searchRange,
+  firstBadVersion,
+  longestPalindromeBuild,
+  sortColors,
+  myAtoi,
+  findAnagrams,
+  reverseBetween,
+  deleteDuplicatesII,
+  rotateRight,
+  partitionList,
+  sortList,
+  middleNode,
+  myQueue,
+  isSymmetric,
+  buildTreeInPost,
+  connectNextII,
+  flatten,
+  hasPathSum,
+  sumNumbers,
+  bstIterator,
+  countNodes,
+  averageOfLevels,
+  zigzagLevelOrder,
+  getMinimumDifference,
+  sortedArrayToBST,
+  constructQuadTree,
+  floodFill,
+  updateMatrix,
+  snakesAndLadders,
+  minMutation,
+  combine,
+  totalNQueens,
+  accountsMerge,
+  findMinHeightTrees,
+  maxSubarraySumCircular,
+  findMaximizedCapital,
+  kSmallestPairs,
+  maxPoints,
+  minimumTotal,
+  minPathSum,
+  uniquePathsWithObstacles,
+  maxProfitIII,
+  maxProfitIV,
+  maximalSquare,
+  jobScheduling,
 ]
 
 export const problemBySlug: Record<string, Problem> = Object.fromEntries(PROBLEMS.map((p) => [p.slug, p]))
