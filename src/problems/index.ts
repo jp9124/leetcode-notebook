@@ -150,6 +150,61 @@ import { wordBreak } from './word-break'
 import { ladderLength } from './word-ladder'
 import { findWords } from './word-search-ii'
 import { exist } from './word-search'
+import { mergeAlternately } from './merge-strings-alternately'
+import { gcdOfStrings } from './greatest-common-divisor-of-strings'
+import { kidsWithCandies } from './kids-with-the-greatest-number-of-candies'
+import { canPlaceFlowers } from './can-place-flowers'
+import { reverseVowels } from './reverse-vowels-of-a-string'
+import { reverseWords } from './reverse-words-in-a-string'
+import { increasingTriplet } from './increasing-triplet-subsequence'
+import { compress } from './string-compression'
+import { moveZeroes } from './move-zeroes'
+import { isSubsequence } from './is-subsequence'
+import { maxOperations } from './max-number-of-k-sum-pairs'
+import { findMaxAverage } from './maximum-average-subarray-i'
+import { maxVowels } from './maximum-number-of-vowels-in-a-substring-of-given-length'
+import { longestOnes } from './max-consecutive-ones-iii'
+import { longestSubarray } from './longest-subarray-of-1s-after-deleting-one-element'
+import { largestAltitude } from './find-the-highest-altitude'
+import { pivotIndex } from './find-pivot-index'
+import { findDifference } from './find-the-difference-of-two-arrays'
+import { uniqueOccurrences } from './unique-number-of-occurrences'
+import { closeStrings } from './determine-if-two-strings-are-close'
+import { equalPairs } from './equal-row-and-column-pairs'
+import { removeStars } from './removing-stars-from-a-string'
+import { asteroidCollision } from './asteroid-collision'
+import { decodeString } from './decode-string'
+import { recentCounter } from './number-of-recent-calls'
+import { predictPartyVictory } from './dota2-senate'
+import { deleteMiddle } from './delete-the-middle-node-of-a-linked-list'
+import { oddEvenList } from './odd-even-linked-list'
+import { pairSum } from './maximum-twin-sum-of-a-linked-list'
+import { leafSimilar } from './leaf-similar-trees'
+import { pathSum3 } from './path-sum-iii'
+import { longestZigZag } from './longest-zigzag-path-in-a-binary-tree'
+import { lcaBinaryTree } from './lowest-common-ancestor-of-a-binary-tree'
+import { maxLevelSum } from './maximum-level-sum-of-a-binary-tree'
+import { searchBST } from './search-in-a-binary-search-tree'
+import { deleteNode } from './delete-node-in-a-bst'
+import { canVisitAllRooms } from './keys-and-rooms'
+import { findCircleNum } from './number-of-provinces'
+import { minReorder } from './reorder-routes-to-make-all-paths-lead-to-the-city-zero'
+import { calcEquation } from './evaluate-division'
+import { nearestExit } from './nearest-exit-from-entrance-in-maze'
+import { smallestInfiniteSet } from './smallest-number-in-infinite-set'
+import { maxScore } from './maximum-subsequence-score'
+import { totalCost } from './total-cost-to-hire-k-workers'
+import { guessNumber } from './guess-number-higher-or-lower'
+import { successfulPairs } from './successful-pairs-of-spells-and-potions'
+import { findPeakElement } from './find-peak-element'
+import { combinationSum3 } from './combination-sum-iii'
+import { tribonacci } from './n-th-tribonacci-number'
+import { numTilings } from './domino-and-tromino-tiling'
+import { maxProfitFee } from './best-time-to-buy-and-sell-stock-with-transaction-fee'
+import { minFlips } from './minimum-flips-to-make-a-or-b-equal-to-c'
+import { suggestedProducts } from './search-suggestions-system'
+import { findMinArrowShots } from './minimum-number-of-arrows-to-burst-balloons'
+import { stockSpanner } from './online-stock-span'
 
 export const PROBLEMS: Problem[] = [
   threeSum,
@@ -303,6 +358,61 @@ export const PROBLEMS: Problem[] = [
   ladderLength,
   findWords,
   exist,
+  mergeAlternately,
+  gcdOfStrings,
+  kidsWithCandies,
+  canPlaceFlowers,
+  reverseVowels,
+  reverseWords,
+  increasingTriplet,
+  compress,
+  moveZeroes,
+  isSubsequence,
+  maxOperations,
+  findMaxAverage,
+  maxVowels,
+  longestOnes,
+  longestSubarray,
+  largestAltitude,
+  pivotIndex,
+  findDifference,
+  uniqueOccurrences,
+  closeStrings,
+  equalPairs,
+  removeStars,
+  asteroidCollision,
+  decodeString,
+  recentCounter,
+  predictPartyVictory,
+  deleteMiddle,
+  oddEvenList,
+  pairSum,
+  leafSimilar,
+  pathSum3,
+  longestZigZag,
+  lcaBinaryTree,
+  maxLevelSum,
+  searchBST,
+  deleteNode,
+  canVisitAllRooms,
+  findCircleNum,
+  minReorder,
+  calcEquation,
+  nearestExit,
+  smallestInfiniteSet,
+  maxScore,
+  totalCost,
+  guessNumber,
+  successfulPairs,
+  findPeakElement,
+  combinationSum3,
+  tribonacci,
+  numTilings,
+  maxProfitFee,
+  minFlips,
+  suggestedProducts,
+  findMinArrowShots,
+  stockSpanner,
 ]
 
 export const problemBySlug: Record<string, Problem> = Object.fromEntries(PROBLEMS.map((p) => [p.slug, p]))

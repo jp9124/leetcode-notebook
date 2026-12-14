@@ -27,6 +27,19 @@ export class Tree {
     return out
   }
 
+  /** Back to LeetCode's level-order array, trailing nulls trimmed (the form a judge prints). */
+  toLevel(): (number | string | null)[] {
+    const out: (number | string | null)[] = []
+    const q: (number | null)[] = [this.root]
+    while (q.length) {
+      const id = q.shift()!
+      out.push(id === null ? null : this.nodes[id].val)
+      if (id !== null) q.push(this.nodes[id].left, this.nodes[id].right)
+    }
+    while (out.length && out[out.length - 1] === null) out.pop()
+    return out
+  }
+
   /** LeetCode level-order format: [3, 9, 20, null, null, 15, 7] */
   static fromLevel(vals: (number | null)[]): Tree {
     const t = new Tree()

@@ -40,3 +40,25 @@ export function intervalList(input: any, key: string, min = 1, max = 8): [number
   if (v.length < min || v.length > max) throw new Error(`"${key}" must have ${min}–${max} intervals`)
   return v.map((x) => [x[0], x[1]])
 }
+
+export function charList(input: any, key: string, min = 1, max = 16): string[] {
+  const v = input?.[key]
+  if (!Array.isArray(v) || !v.every((x) => typeof x === 'string' && x.length === 1)) throw new Error(`"${key}" must be an array of single characters`)
+  if (v.length < min || v.length > max) throw new Error(`"${key}" must have ${min}–${max} items`)
+  return v
+}
+
+export function wordList(input: any, key: string, min = 1, max = 8, maxLen = 10): string[] {
+  const v = input?.[key]
+  if (!Array.isArray(v) || !v.every((x) => typeof x === 'string' && /^[a-z]+$/.test(x) && x.length <= maxLen))
+    throw new Error(`"${key}" must be a list of lowercase words, each up to ${maxLen} letters`)
+  if (v.length < min || v.length > max) throw new Error(`"${key}" must have ${min}–${max} words`)
+  return v
+}
+
+/** A 0/1 array, e.g. a flowerbed or a binary string as numbers. */
+export function bitArray(input: any, key: string, min = 1, max = 16): number[] {
+  const v = numArray(input, key, min, max)
+  if (!v.every((x) => x === 0 || x === 1)) throw new Error(`"${key}" must contain only 0s and 1s`)
+  return v
+}
