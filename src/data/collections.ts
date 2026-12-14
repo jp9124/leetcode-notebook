@@ -1,5 +1,8 @@
 import { CATALOG, CATEGORIES, type CatalogEntry } from './blind75'
 import { NC150, NC150_CATEGORIES } from './neetcode150'
+import { TI150, TI150_CATEGORIES } from './topInterview150'
+import { GRIND75, GRIND75_CATEGORIES } from './grind75'
+import { LC75, LC75_CATEGORIES } from './leetcode75'
 
 export interface Collection {
   id: string
@@ -40,7 +43,9 @@ export const COLLECTIONS: Collection[] = [
     tagline: "LeetCode's official study plan",
     description: 'LeetCode\'s own list of 150 classic interview questions, organised by topic, from arrays and strings to Kadane, binary search and multidimensional DP.',
     size: 150,
-    status: 'placeholder',
+    status: 'ready',
+    entries: TI150,
+    categories: TI150_CATEGORIES,
   },
   {
     id: 'grind-75',
@@ -48,7 +53,9 @@ export const COLLECTIONS: Collection[] = [
     tagline: 'A week-by-week schedule',
     description: 'From the author of Blind 75: an updated list ordered into an 8-week plan, which can be stretched to 169 questions if you have more time.',
     size: 75,
-    status: 'placeholder',
+    status: 'ready',
+    entries: GRIND75,
+    categories: GRIND75_CATEGORIES,
   },
   {
     id: 'leetcode-75',
@@ -56,7 +63,9 @@ export const COLLECTIONS: Collection[] = [
     tagline: 'Essentials in 75 questions',
     description: "LeetCode's compact study plan, focused on the most common patterns, for when you have a few weeks to prepare.",
     size: 75,
-    status: 'placeholder',
+    status: 'ready',
+    entries: LC75,
+    categories: LC75_CATEGORIES,
   },
 ]
 
