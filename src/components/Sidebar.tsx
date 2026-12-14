@@ -1,12 +1,14 @@
 import { useMemo, useState } from 'react'
 import { collectionById, COLLECTIONS } from '../data/collections'
 import { problemBySlug } from '../problems'
+import { LANGS, setLang, useLang, type Lang } from '../lang'
 
 interface Props { collectionId: string; current?: string; section?: string; open: boolean; onNavigate: () => void }
 
 export function Sidebar({ collectionId, current, section, open, onNavigate }: Props) {
   const [q, setQ] = useState('')
   const [onlyDone, setOnlyDone] = useState(false)
+  const lang = useLang()
   const col = collectionById[collectionId] ?? COLLECTIONS[0]
   const entries = col.entries ?? []
   const list = useMemo(
@@ -26,11 +28,18 @@ export function Sidebar({ collectionId, current, section, open, onNavigate }: Pr
           {COLLECTIONS.map((c) => <option key={c.id} value={c.id}>{c.name}{c.status === 'placeholder' ? ' (soon)' : ''}</option>)}
         </select>
       </label>
+      <label className="col-pick">
+        <span>Solution language</span>
+        <select value={lang} onChange={(e) => setLang(e.target.value as Lang)}>
+          {LANGS.map((l) => <option key={l.id} value={l.id}>{l.name}</option>)}
+        </select>
+      </label>
       <div className="progress">
         <div className="progress-bar"><div style={{ width: `${(done / col.size) * 100}%` }} /></div>
         <a href={`#/c/${col.id}`}>{done} / {col.size} written up · overview</a>
       </div>
       <a href="#/concepts" className={'nav-concepts' + (section === 'concepts' ? ' on' : '')}>⚙ The Toolbox: data structures &amp; techniques</a>
+      <a href="#/phrasebook" className={'nav-concepts' + (section === 'phrasebook' ? ' on' : '')}>⇄ Phrasebook: the same idea in every language</a>
       {col.status === 'placeholder' ? (
         <p className="nav-empty">The {col.name} list hasn't been added yet.</p>
       ) : (

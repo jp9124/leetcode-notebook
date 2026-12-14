@@ -211,8 +211,36 @@ h1, h2, h3 { font-family: var(--serif); font-weight: 600; line-height: 1.15; }
 .counter { font: 12px var(--mono); color: #cfc8b6; min-width: 52px; text-align: right; }
 
 .code-pane { background: #1f1d18; border-radius: 6px; border: 1.5px solid var(--ink); box-shadow: 5px 5px 0 var(--red); overflow: hidden; display: flex; flex-direction: column; }
-.pane-tab { font: 12px var(--mono); color: #cfc8b6; padding: 8px 14px; background: #2a2821; border-bottom: 1px solid #3a372f; }
-.pane-tab::before { content: '●  '; color: var(--red); }
+.pane-tabs { display: flex; flex-wrap: wrap; background: #2a2821; border-bottom: 1px solid #3a372f; }
+.pane-tab { font: 12px var(--mono); color: #8d8676; padding: 8px 12px; background: none; border: 0; border-right: 1px solid #3a372f; cursor: pointer; transition: color .15s, background .15s; }
+.pane-tab:hover { color: #e9e3d4; }
+.pane-tab.on { color: #f3eddd; background: #1f1d18; box-shadow: inset 0 2px 0 var(--red); }
+.pane-tab.on::before { content: '● '; color: var(--red); }
+.pane-tab.none { opacity: .45; }
+.pane-note { font: 12.5px/1.55 var(--body); color: #cfc8b6; background: #2a2821; padding: 9px 14px; border-top: 1px solid #3a372f; }
+.pane-note:first-of-type { border-top: 0; border-bottom: 1px solid #3a372f; }
+.lang-note { border-top: 1px solid #3a372f; }
+.lang-note b { font: 600 10.5px var(--mono); letter-spacing: .08em; text-transform: uppercase; color: var(--gold); margin-right: 6px; }
+.lang-note code { background: #3a372f; color: #f3eddd; }
+.tk-type { color: #d9b8e8; }
+.lang-picker { display: inline-flex; flex-wrap: wrap; gap: 0; border: 1.5px solid var(--ink); border-radius: 4px; overflow: hidden; background: var(--paper); }
+.lang-picker button { font: 12px var(--mono); padding: 6px 11px; border: 0; border-right: 1px solid var(--ink); background: none; color: var(--ink); cursor: pointer; }
+.lang-picker button:last-child { border-right: 0; }
+.lang-picker button:hover { background: rgba(0,0,0,.05); }
+.lang-picker button.on { background: var(--ink); color: var(--paper); }
+.lang-picker.compact button { padding: 4px 7px; font-size: 11px; }
+.lang-block { margin-top: 18px; padding-top: 14px; border-top: 1.5px dashed rgba(0,0,0,.18); }
+.lang-block h3 { font: 600 11px var(--mono); letter-spacing: .1em; text-transform: uppercase; color: var(--red); margin: 0 0 8px; }
+.phrasebook { overflow-x: auto; margin-top: 22px; }
+.phrasebook table { border-collapse: collapse; min-width: 980px; width: 100%; font-size: 13px; }
+.phrasebook th, .phrasebook td { text-align: left; vertical-align: top; padding: 8px 10px; border-bottom: 1px solid rgba(0,0,0,.12); }
+.phrasebook th { font: 600 11px var(--mono); letter-spacing: .08em; text-transform: uppercase; position: sticky; top: 0; background: var(--paper); }
+.phrasebook th.on, .phrasebook td.on { background: rgba(233,185,73,.16); }
+.phrasebook td code { white-space: pre; font: 12px/1.5 var(--mono); background: none; padding: 0; }
+.phrasebook tr.group td { font: 600 15px var(--display); padding-top: 22px; border-bottom: 1.5px solid var(--ink); }
+.phrasebook td.task { color: #4b463c; min-width: 150px; }
+.side-lang { margin: 0 0 14px; display: grid; gap: 6px; }
+.side-lang > span { font: 600 10.5px var(--mono); letter-spacing: .1em; text-transform: uppercase; opacity: .65; }
 .code { margin: 0; padding: 12px 0; font: 13.5px/1.75 var(--mono); color: #e9e3d4; background: #1f1d18; overflow-x: auto; border-radius: 4px; }
 .code-line { padding: 0 16px 0 0; white-space: pre; transition: background .25s; border-left: 3px solid transparent; }
 .code-line.is-active { background: rgba(233, 185, 73, .16); border-left-color: var(--gold); }
@@ -404,3 +432,6 @@ kbd { font: 12px var(--mono); border: 1.5px solid var(--ink); border-bottom-widt
 .ph-grid i { width: 16px; height: 16px; border: 1.5px solid var(--rule); border-radius: 2px; animation: pop .4s both; }
 
 .gweight { font: 600 11px var(--mono); fill: var(--blue); paint-order: stroke; stroke: var(--card); stroke-width: 4px; }
+.muted-note { font-size: 13px; opacity: .6; font-style: italic; }
+.concepts .p-head .lang-picker { margin-top: 14px; }
+.pb-note { font-size: 11.5px; line-height: 1.45; color: var(--red); margin-top: 4px; max-width: 220px; }

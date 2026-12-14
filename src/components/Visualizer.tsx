@@ -2,7 +2,7 @@ import { useEffect, useMemo, useState } from 'react'
 import type { Frame, Problem } from '../types'
 import { ArrayView, AuxView, ListView, TreeView } from './views'
 import { ChainView, GraphView, GridView, IntervalView, TrieView } from './views2'
-import { CodeBlock } from './CodeBlock'
+import { CodePane } from './CodePane'
 
 const SPEEDS = [0.5, 1, 2, 4]
 
@@ -114,10 +114,7 @@ export function Visualizer({ problem }: { problem: Problem }) {
             </select>
           </div>
         </div>
-        <div className="code-pane">
-          <div className="pane-tab">solution.py</div>
-          <CodeBlock code={problem.code} active={frame?.line} />
-        </div>
+        <CodePane problem={problem} line={frame?.line} />
       </div>
     </section>
   )

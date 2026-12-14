@@ -2,9 +2,11 @@ import type { Problem } from '../types'
 import { conceptById } from '../data/concepts'
 import { Visualizer } from './Visualizer'
 import { Rich } from './Rich'
-import { CodeBlock } from './CodeBlock'
+import { ConceptLangPart } from './ConceptBody'
+import { useLang } from '../lang'
 
 export function ProblemPage({ p }: { p: Problem }) {
+  const lang = useLang()
   return (
     <article className="problem" key={p.slug}>
       <header className="p-head rise">
@@ -48,7 +50,7 @@ export function ProblemPage({ p }: { p: Problem }) {
               <details key={id} className="concept-mini">
                 <summary><span className="kind">{c.kind}</span>{c.name}</summary>
                 <p><Rich text={c.summary} /></p>
-                <CodeBlock code={c.snippet} />
+                <ConceptLangPart c={c} lang={lang} mini />
                 <a href={`#/concepts/${c.id}`}>Full explanation →</a>
               </details>
             )

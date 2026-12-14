@@ -1,5 +1,6 @@
 import { useEffect, useState } from 'react'
 import { useRoute } from './router'
+import { PhrasebookPage } from './components/PhrasebookPage'
 import { problemBySlug } from './problems'
 import { Sidebar } from './components/Sidebar'
 import { Home } from './components/Home'
@@ -35,6 +36,7 @@ export function App() {
       </div>
     )
   } else if (section === 'c' && a && collectionById[a]) page = <CollectionPage key={a} c={collectionById[a]} />
+  else if (section === 'phrasebook') page = <PhrasebookPage />
   else if (section === 'concepts') page = <ConceptsPage key={a ?? 'all'} focus={a} />
   else page = <Home />
 
