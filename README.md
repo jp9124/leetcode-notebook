@@ -22,6 +22,12 @@ npm run dev
 
 `src/data/collections.ts` defines the question sets. A collection with `status: 'placeholder'` shows a "coming soon" page. To make one real, give it `entries` (title, slug, difficulty, category) and `categories`, and set `status: 'ready'`. Write-ups are keyed by slug and shared across collections, so a problem written once appears in every collection that lists it.
 
+## Finished problems
+
+Tick a problem in the sidebar or on its page to mark it as finished. Marks are kept by slug in localStorage (`src/finished.ts`), so a problem counts in every collection that lists it, but they don't follow you to another browser.
+
+`#/import` marks everything you've solved on LeetCode. There is no official API for this, so you open LeetCode's problem data while logged in and paste it in. `src/leetcodeImport.ts` reads it; if LeetCode changes the format, that's the file to fix.
+
 ## Other languages
 
 Each solution is written in Python (the animations step through the Python) and translated into C++, Java, JavaScript and Rust. The language picker in the sidebar and on the Concepts page sets the language for the whole site, and the choice is saved in localStorage.

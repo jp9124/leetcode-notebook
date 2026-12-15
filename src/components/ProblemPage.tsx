@@ -4,9 +4,11 @@ import { Visualizer } from './Visualizer'
 import { Rich } from './Rich'
 import { ConceptLangPart } from './ConceptBody'
 import { useLang } from '../lang'
+import { setFinished, useFinished } from '../finished'
 
 export function ProblemPage({ p }: { p: Problem }) {
   const lang = useLang()
+  const done = useFinished().has(p.slug)
   return (
     <article className="problem" key={p.slug}>
       <header className="p-head rise">
@@ -15,6 +17,10 @@ export function ProblemPage({ p }: { p: Problem }) {
           <span className={`diff d-${p.difficulty}`}>{p.difficulty}</span>
           <span className="p-cat">{p.category}</span>
           <a className="lc-link" href={`https://leetcode.com/problems/${p.slug}/`} target="_blank" rel="noreferrer">open on LeetCode ↗</a>
+          <label className={'finish' + (done ? ' on' : '')}>
+            <input type="checkbox" className="tick" checked={done} onChange={(e) => setFinished([p.slug], e.target.checked)} />
+            {done ? 'Finished' : 'Mark as finished'}
+          </label>
         </div>
         <h1>{p.title}</h1>
         <p className="prompt"><Rich text={p.prompt} /></p>

@@ -7,6 +7,7 @@ import { SidebarResizer } from './components/SidebarResizer'
 import { Home } from './components/Home'
 import { ProblemPage } from './components/ProblemPage'
 import { ConceptsPage } from './components/ConceptsPage'
+import { ImportPage } from './components/ImportPage'
 import { CollectionPage } from './components/CollectionPage'
 import { ALL_ENTRIES, collectionById, DEFAULT_COLLECTION } from './data/collections'
 
@@ -38,6 +39,7 @@ export function App() {
     )
   } else if (section === 'c' && a && collectionById[a]) page = <CollectionPage key={a} c={collectionById[a]} />
   else if (section === 'phrasebook') page = <PhrasebookPage />
+  else if (section === 'import') page = <ImportPage />
   else if (section === 'concepts') page = <ConceptsPage key={a ?? 'all'} focus={a} />
   else page = <Home />
 

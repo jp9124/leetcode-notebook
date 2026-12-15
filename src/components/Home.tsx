@@ -1,8 +1,10 @@
 import { COLLECTIONS } from '../data/collections'
-import { problemBySlug, PROBLEMS } from '../problems'
+import { PROBLEMS } from '../problems'
+import { useFinished } from '../finished'
 import { CONCEPTS } from '../data/concepts'
 
 export function Home() {
+  const finished = useFinished()
   return (
     <div className="home">
       <header className="hero rise">
@@ -21,7 +23,7 @@ export function Home() {
       <h2 className="section-h rise" style={{ animationDelay: '60ms' }}>Collections</h2>
       <div className="shelf">
         {COLLECTIONS.map((c, i) => {
-          const done = c.entries ? c.entries.filter((e) => problemBySlug[e.slug]).length : 0
+          const done = c.entries ? c.entries.filter((e) => finished.has(e.slug)).length : 0
           return (
             <a key={c.id} href={`#/c/${c.id}`} className={'book rise' + (c.status === 'placeholder' ? ' ph' : '')} style={{ animationDelay: `${100 + i * 60}ms` }}>
               <span className="book-size">{c.size}</span>
@@ -31,7 +33,7 @@ export function Home() {
                 {c.status === 'ready' ? (
                   <>
                     <div className="progress-bar light"><div style={{ width: `${(done / c.size) * 100}%` }} /></div>
-                    <span>{done}/{c.size} written up</span>
+                    <span>{done}/{c.size} finished</span>
                   </>
                 ) : <span className="badge-soon">coming soon</span>}
               </div>

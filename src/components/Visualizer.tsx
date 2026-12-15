@@ -36,7 +36,9 @@ export function Visualizer({ problem }: { problem: Problem }) {
 
   useEffect(() => {
     const onKey = (e: KeyboardEvent) => {
-      if ((e.target as HTMLElement).closest('input, textarea')) return
+      const el = e.target as HTMLElement
+      if (el.closest('input:not([type=checkbox]), textarea')) return
+      if (e.key === ' ' && el.closest('input')) return // space ticks the focused checkbox
       if (e.key === 'ArrowRight') setStep((s) => Math.min(s + 1, last))
       else if (e.key === 'ArrowLeft') setStep((s) => Math.max(s - 1, 0))
       else if (e.key === ' ') { e.preventDefault(); setPlaying((p) => !p) }

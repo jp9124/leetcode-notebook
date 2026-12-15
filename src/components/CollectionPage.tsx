@@ -1,8 +1,10 @@
 import type { Collection } from '../data/collections'
 import { problemBySlug } from '../problems'
+import { useFinished } from '../finished'
 import { conceptById } from '../data/concepts'
 
 export function CollectionPage({ c }: { c: Collection }) {
+  const finished = useFinished()
   if (c.status === 'placeholder' || !c.entries) {
     return (
       <div className="collection">
@@ -19,11 +21,11 @@ export function CollectionPage({ c }: { c: Collection }) {
       </div>
     )
   }
-  const done = c.entries.filter((e) => problemBySlug[e.slug]).length
+  const done = c.entries.filter((e) => finished.has(e.slug)).length
   return (
     <div className="collection">
       <header className="p-head rise">
-        <div className="p-meta"><span className="p-cat">Collection · {c.size} problems</span><span>{done}/{c.entries.length} written up</span></div>
+        <div className="p-meta"><span className="p-cat">Collection · {c.size} problems</span><span>{done}/{c.entries.length} finished</span></div>
         <h1>{c.name}</h1>
         <p className="prompt">{c.description}</p>
       </header>
@@ -31,13 +33,13 @@ export function CollectionPage({ c }: { c: Collection }) {
         const items = c.entries!.filter((e) => e.category === cat)
         return (
           <section key={cat} className="cat-block rise" style={{ animationDelay: `${60 + ci * 40}ms` }}>
-            <h2 className="section-h">{cat}<span>{items.filter((e) => problemBySlug[e.slug]).length}/{items.length}</span></h2>
+            <h2 className="section-h">{cat}<span>{items.filter((e) => finished.has(e.slug)).length}/{items.length}</span></h2>
             <div className="cards">
               {items.map((e) => {
                 const p = problemBySlug[e.slug]
                 return (
                   <a key={e.slug} href={`#/p/${e.slug}`} className={'card' + (p ? '' : ' card-pending')}>
-                    <div className="card-top"><span>{p ? `#${p.id}` : 'soon'}</span><span className={`diff d-${e.difficulty}`}>{e.difficulty}</span></div>
+                    <div className="card-top"><span>{p ? `#${p.id}` : 'soon'}{finished.has(e.slug) && <b className="card-done">✓ finished</b>}</span><span className={`diff d-${e.difficulty}`}>{e.difficulty}</span></div>
                     <h3>{e.title}</h3>
                     <div className="card-tags">{p?.concepts.slice(0, 2).map((id) => <span key={id}>{conceptById[id]?.name}</span>)}</div>
                   </a>
