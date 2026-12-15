@@ -2,7 +2,6 @@ import { useMemo, useState } from 'react'
 import { collectionById, COLLECTIONS } from '../data/collections'
 import { problemBySlug } from '../problems'
 import { LANGS, setLang, useLang, type Lang } from '../lang'
-import { setTheme, THEMES, useTheme } from '../theme'
 
 interface Props { collectionId: string; current?: string; section?: string; open: boolean; onNavigate: () => void }
 
@@ -10,7 +9,6 @@ export function Sidebar({ collectionId, current, section, open, onNavigate }: Pr
   const [q, setQ] = useState('')
   const [onlyDone, setOnlyDone] = useState(false)
   const lang = useLang()
-  const theme = useTheme()
   const col = collectionById[collectionId] ?? COLLECTIONS[0]
   const entries = col.entries ?? []
   const list = useMemo(
@@ -36,19 +34,6 @@ export function Sidebar({ collectionId, current, section, open, onNavigate }: Pr
           {LANGS.map((l) => <option key={l.id} value={l.id}>{l.name}</option>)}
         </select>
       </label>
-      <div className="theme-pick" role="radiogroup" aria-label="Theme">
-        <span>Theme</span>
-        <div>
-          {THEMES.map((t) => (
-            <button key={t.id} role="radio" aria-checked={theme === t.id} className={theme === t.id ? 'on' : ''} title={t.blurb} onClick={() => setTheme(t.id)}>
-              <i style={{ background: t.swatch[0], borderColor: t.swatch[1] }}>
-                {t.swatch.slice(2).map((c) => <b key={c} style={{ background: c }} />)}
-              </i>
-              {t.name}
-            </button>
-          ))}
-        </div>
-      </div>
       <div className="progress">
         <div className="progress-bar"><div style={{ width: `${(done / col.size) * 100}%` }} /></div>
         <a href={`#/c/${col.id}`}>{done} / {col.size} written up · overview</a>

@@ -3,6 +3,7 @@ import { useRoute } from './router'
 import { PhrasebookPage } from './components/PhrasebookPage'
 import { problemBySlug } from './problems'
 import { Sidebar } from './components/Sidebar'
+import { SidebarResizer } from './components/SidebarResizer'
 import { Home } from './components/Home'
 import { ProblemPage } from './components/ProblemPage'
 import { ConceptsPage } from './components/ConceptsPage'
@@ -44,6 +45,7 @@ export function App() {
     <div className="shell">
       <button className="nav-toggle" onClick={() => setNavOpen((o) => !o)} aria-label="Toggle problem list">☰</button>
       <Sidebar collectionId={collectionId} current={section === 'p' ? a : undefined} section={section} open={navOpen} onNavigate={() => setNavOpen(false)} />
+      <SidebarResizer />
       <main className="main">{page}</main>
     </div>
   )
